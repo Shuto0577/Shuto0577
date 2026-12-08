@@ -15,3 +15,7 @@ Unityを中心に、ゲームの企画・設計から3Dモデリング、実装�
 ## 使用技術
 
 Unity / C# / UniTask / DOTween / Blender / ibisPaint
+
+## 作品ごとのスクリプトはこちらから
+
+https://github.com/Shuto0577/Scripts
